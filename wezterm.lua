@@ -24,9 +24,9 @@ config.animation_fps = 60
 config.cursor_thickness = "2px"
 
 
--- Theme (change the theme name here: 'retrocode', 'tactical-noir')
+-- Theme (change the theme name here: 'retrocode', 'tactical-noir', 'cyberpunk-night')
 local themes = require('themes')
-local theme = themes['tactical-noir']
+local theme = themes['cyberpunk-night']
 
 local colors = {}
 for k, v in pairs(theme.colors) do
